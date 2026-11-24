@@ -4,7 +4,7 @@
   <name>navigator_localization</name>
   <version>0.1.0</version>
   <description>EKF localization of the Navigator-M robot from UWB ranges (course project stage 5).</description>
-  <maintainer email="anton@example.com">Anton Cheparin</maintainer>
+  <maintainer email="nikita@example.com">Nikita</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

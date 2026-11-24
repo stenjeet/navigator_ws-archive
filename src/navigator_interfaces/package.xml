@@ -4,7 +4,7 @@
   <name>navigator_interfaces</name>
   <version>0.1.0</version>
   <description>Messages for landmark observations and maps of the Navigator-M project (stages 7-8).</description>
-  <maintainer email="anton@example.com">Anton Cheparin</maintainer>
+  <maintainer email="nikita@example.com">Nikita</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

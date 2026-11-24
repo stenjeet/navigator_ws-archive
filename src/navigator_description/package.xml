@@ -4,7 +4,7 @@
   <name>navigator_description</name>
   <version>0.1.0</version>
   <description>URDF model and RViz configuration for the Navigator-M robot and its test polygon.</description>
-  <maintainer email="anton@example.com">Anton Cheparin</maintainer>
+  <maintainer email="nikita@example.com">Nikita</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

@@ -4,7 +4,7 @@
   <name>navigator_sim</name>
   <version>0.1.0</version>
   <description>Simulated ground truth motion, UWB ranges, lidar scans and polygon markers for the Navigator-M robot (course project stages 2-4).</description>
-  <maintainer email="anton@example.com">Anton Cheparin</maintainer>
+  <maintainer email="nikita@example.com">Nikita</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
